@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LazyBum - AI Classroom Assistant</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 LazyBum AI Classroom Assistant</h1>
+            <div class="controls">
+                <button id="startBtn" class="btn btn-primary">Start Listening</button>
+                <button id="stopBtn" class="btn btn-secondary" disabled>Stop</button>
+                <button id="generateNotesBtn" class="btn btn-success" disabled>Generate Notes</button>
+                <div class="status-indicator">
+                    <span id="status">Ready</span>
+                    <div id="recording-indicator" class="recording-dot"></div>
+                </div>
+            </div>
+        </header>
+
+        <main class="content-grid">
+            <!-- Live Transcript Panel -->
+            <div class="panel transcript-panel">
+                <div class="panel-header">
+                    <h2>📝 Live Transcript</h2>
+                    <button id="clearTranscript" class="btn btn-small">Clear</button>
+                </div>
+                <div id="transcript" class="panel-content">
+                    <p class="placeholder">Audio transcription will appear here in real-time...</p>
+                </div>
+            </div>
+
+            <!-- Suggested Answers Panel -->
+            <div class="panel answers-panel">
+                <div class="panel-header">
+                    <h2>💡 Suggested Answers</h2>
+                </div>
+                <div id="answers" class="panel-content">
+                    <p class="placeholder">AI-generated answers and explanations will appear here...</p>
+                </div>
+            </div>
+
+            <!-- Smart Questions Panel -->
+            <div class="panel questions-panel">
+                <div class="panel-header">
+                    <h2>❓ Smart Questions to Ask</h2>
+                </div>
+                <div id="questions" class="panel-content">
+                    <p class="placeholder">Thoughtful questions will appear here to help you engage...</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="connection-status">
+                Connection: <span id="connectionStatus">Disconnected</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="static/app.js"></script>
+</body>
+</html>
